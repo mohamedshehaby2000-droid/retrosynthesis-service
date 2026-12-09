@@ -1,0 +1,7 @@
+# Python 3.11 is configured in Render.
+# AiZynthFinder is open source; the public model and stock files are downloaded at build time.
+aizynthfinder==4.4.1
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pandas==2.2.3
+pyarrow==25.0.1
